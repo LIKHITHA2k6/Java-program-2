@@ -1,0 +1,9 @@
+public class Main{
+public static void msin(string[]args){
+stduent s1=new student();
+s1.setName("likhitha "); 
+s1.setAge(19);
+system. out. println("Name:"+s1.getName());
+system. out. println("Age:"+s1.getAge());
+ }
+}
